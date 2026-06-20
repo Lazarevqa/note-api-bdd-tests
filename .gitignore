@@ -1,0 +1,23 @@
+venv/
+env/
+ENV/
+.venv/
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.vscode/
+.idea/
+*.iml
+
+*.log
+
+.DS_Store
+Thumbs.db
+
+.pytest_cache/
+.tox/
+
+*.feature~  # резервные копии
